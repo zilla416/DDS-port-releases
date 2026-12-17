@@ -1,8 +1,10 @@
-# DDS Vita port: test builds
+# DDS Vita port: public builds
 
-Private test builds of the PS Vita port of Digital Devil Saga (dds1). The latest build is on the [Releases](../../releases) page.
+Builds of the PS Vita port of Digital Devil Saga (dds1). The latest build is on the [Releases](../../releases) page.
 
 This repo holds the app (the VPK) and a small script, nothing from the game: no disc image, no saves, no music or movies. You make those yourself from your own disc, and they stay on your Vita in `ux0:data/dds1`.
+
+Megaten Vita Ports Discord server: https://discord.gg/TGetAmNaHE
 
 ## Setting up the game's data folder
 
@@ -39,6 +41,6 @@ The game makes its other folders (saves and so on) by itself the first time it r
 
 ## Reporting a problem
 
-- Say what happened and where in the game, and which build (the release name, for example `rp322`).
+- In https://discord.gg/TGetAmNaHE #feedback say what happened and where in the game, and which build (the release name, for example `rp322`).
 - Right after it happens, copy `ux0:data/dds1/log.txt` from the Vita and send it. The log is written while the game runs and is replaced at the next start.
 - For speed: a photo with the on-screen counter (both lines) helps.
