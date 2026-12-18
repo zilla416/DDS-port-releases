@@ -39,6 +39,8 @@ The game makes its other folders (saves and so on) by itself the first time it r
 3. The game needs `libshacccg.suprx` extracted once on your Vita (the shader compiler vitaGL uses). If you ran an earlier build, you have it already.
    Also turn on Settings > HENkaku Settings > Enable Unsafe Homebrew, if it is off: the game needs it to read that file on some Vitas.
 
+## Support development for the SMT Vita ports: https://ko-fi.com/zilla416  ❤️
+
 ## Reporting a problem
 
 - In https://discord.gg/TGetAmNaHE #feedback say what happened and where in the game, and which build (the release name, for example `rp322`).
